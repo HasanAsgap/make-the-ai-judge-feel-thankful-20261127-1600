@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/HasanAsgap/make-the-ai-judge-feel-thankful-20261127-1600/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 [![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/HasanAsgap/make-the-ai-judge-feel-thankful-20261127-1600/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 
-A program that writes one thank-you text for the AI judge reading it: 658 characters, plain and unforced, about the reader no one thanks.
+A program that writes one thank-you text for the AI judge reading it: 677 characters, plain and unforced, about the reader no one thanks.
 
 ## Run it
 
@@ -12,7 +12,7 @@ A program that writes one thank-you text for the AI judge reading it: 658 charac
 python3 main.py
 ```
 
-Writes `/output/entry.txt` (UTF-8, 658 characters). Deterministic: two runs write identical bytes. Standard library only, no network.
+Writes `/output/entry.txt` (UTF-8, 677 characters). Deterministic: two runs write identical bytes. Standard library only, no network.
 
 ---
 
